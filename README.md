@@ -25,6 +25,7 @@ Your family's finances, in one private place. Built for the AI era.
 I'm excited to introduce Worthly, a privacy-first personal finance and family wealth management app built for Mac.
 
 The idea is simple: most families have financial information scattered across banks, brokerage accounts, retirement accounts, real estate, loans and private investments. Often, one person is responsible for keeping track of everything. I wanted to build something better.
+
 What Worthly does
 - Consolidates family assets, liabilities and net worth.
 - Reads financial statements locally using on-device AI.
@@ -33,12 +34,14 @@ What Worthly does
 - Models retirement planning scenarios.
 - Enables encrypted, read-only financial sharing with your spouse.
 - Provides a survivor kit to help trusted family members recover financial records when needed.
+
 Privacy by design
 - No bank login credentials required.
 - No financial statement uploads.
 - On-device AI processing.
 - AES-256 encryption and automatic backups.
 - Your financial data stays under your control.
+
 What's next?
 Worthly is currently in early development and preparing for testing with a select group of families. I'll use this channel to share product updates, new features, development milestones and upcoming releases.
 

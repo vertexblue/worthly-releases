@@ -26,7 +26,7 @@ Most families have their finances scattered across banks, brokerages, retirement
 Every account by type, owner and institution, with its history. Import PDF statements, Quicken/OFX files and CSVs. Worthly reads them on your Mac, shows what changed and asks before accepting.
 
 ### Cash flow and spending
-See what came in, what went out and where it went. Transactions are sorted into categories automatically, and you can add your own categories, rules, tags and splits.
+See what came in, what went out and where it went. Click a month or a category, and the totals and transactions follow. Transactions are sorted into categories automatically, and you can add your own categories, rules, tags and splits.
 
 ![Cash flow by month and category](images/cash-flow.jpg)
 
@@ -57,9 +57,14 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 
 ![Worthly Kin on Windows and Linux](images/kin-windows-linux.png)
 
-- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags. Your Mac applies the changes, keeps a history and lets you undo them.
+- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags. On Windows and Linux they can select several transactions and change them together.
 - **On an Android phone:** a read-only view to carry with you.
 - **Survivor kit:** three pieces, and any two of them open the records. Give them to people you trust, so your family isn't locked out if something happens to you.
+
+### Collaboration: you have the last word
+When someone changes transactions on a paired computer, your Mac applies the changes and lists them in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.
+
+![Reviewing changes from paired computers](images/collaboration.jpg)
 
 ## Privacy by design
 

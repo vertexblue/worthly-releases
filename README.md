@@ -1,50 +1,124 @@
-# Worthly for macOS
+<p align="center"><img src="images/worthly.png" width="120" alt="Worthly"></p>
 
-Download the app for your Mac, and it keeps itself up to date.
+<h1 align="center">Worthly</h1>
+
+<p align="center"><b>Know where you stand. Keep it in the family.</b><br>
+Your family's finances, in one private place, on your own Mac.</p>
+
+<p align="center"><a href="../../releases/latest"><b>Download the latest release</b></a> · <a href="#install">How to install</a> · <a href="#privacy-by-design">Privacy</a></p>
+
+![Net worth, accounts and transactions in Worthly](images/accounts.jpg)
+
+*All pictures show the made-up family that comes with the app.*
+
+Most families have their finances scattered across banks, brokerages, retirement plans, real estate, loans and private deals, and one person who keeps track of it all. Worthly brings everything together without asking for a single bank password, and makes sure the rest of the family isn't left in the dark.
+
+## Why Worthly
+
+- **No bank logins.** Drop in the statements you already get. Worthly never asks for your bank username or password.
+- **Your records stay with you.** They live on your Mac, not in our cloud. We don't have one.
+- **The whole picture.** Checking to 401(k), the house, the car, and the private fund that only sends a PDF once a quarter.
+- **Made for two, and for the day it matters.** Share an encrypted copy with your spouse, and leave a survivor kit so your family can open the records without you.
+
+## What it does
+
+### Net worth and accounts
+Every account by type, owner and institution, with its history. Import PDF statements, Quicken/OFX files and CSVs. Worthly reads them on your Mac, shows what changed and asks before accepting.
+
+### Cash flow and spending
+See what came in, what went out and where it went. Transactions are sorted into categories automatically, and you can add your own categories, rules, tags and splits.
+
+![Cash flow by month and category](images/cash-flow.jpg)
+
+### Portfolio analysis
+Look at all your investments together by asset class, sector, tax status, owner and more. See the companies you own through your funds, what your funds cost, and how you did against the S&P 500 and other indexes.
+
+![Portfolio by tax status](images/portfolio.jpg)
+
+### Private investments
+Track contributions, distributions, current value and return (XIRR, DPI, TVPI) for every fund and deal, by sponsor.
+
+![Private investment returns](images/private-investments.jpg)
+
+### Retirement
+Test your plan against 10,000 simulated markets. Then ask the real questions: *Can we retire two years earlier? How much can we safely spend? What if markets crash?* Includes Roth conversions and required withdrawals.
+
+![Retirement simulation](images/retirement.jpg)
+
+### Estate planning and reports
+See who owns what, a projection of estate tax, and where everything goes if either spouse dies first. Print a bank-ready personal financial statement for each person.
+
+### AI that stays on your Mac
+For statements Worthly doesn't recognize, you can turn on an AI model that runs entirely on your Mac. It fills in the details beside the PDF for you to check, and nothing is saved until you approve it. It's optional and needs an Apple silicon Mac with at least 16 GB of memory.
+
+## Share it with your family: Worthly Kin
+
+Worthly Kin is the companion copy for the people you trust. You approve each device, and you can remove it at any time.
+
+![Worthly Kin on Windows and Linux](images/kin-windows-linux.png)
+
+- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags. Your Mac applies the changes, keeps a history and lets you undo them.
+- **On an Android phone:** a read-only view to carry with you.
+- **Survivor kit:** three pieces, and any two of them open the records. Give them to people you trust, so your family isn't locked out if something happens to you.
+
+## Privacy by design
+
+- No bank credentials, no account linking, and no ads.
+- Your statements and balances are never uploaded to us. Shared copies go only to a folder you choose, such as iCloud Drive, Google Drive or your own network drive, and are encrypted first.
+- You can encrypt your records and backups with AES-256.
+- Sharing between up-to-date devices uses post-quantum encryption (ML-KEM-1024) on top of today's standard, so a copy saved now stays protected against future computers.
+
+**When Worthly goes online:** for prices, using your own free Tiingo key (only ticker symbols are sent); for public fund and index data; for bank logos; for app updates; and, only if you ask, to download the AI model or check an address with the U.S. Census Bureau. Your balances, transactions and statements are never part of it.
+
+## Platforms
+
+| | What you get | Needs |
+|---|---|---|
+| **Mac** | The full app, or a paired copy | macOS 14 or later, Apple silicon or Intel |
+| **Windows** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD PC |
+| **Linux** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD, installs from a `.deb` |
+| **Android** | Worthly Kin: read-only | Android 12 or later |
+| **iPhone** | In development | |
+
+Worthly Kin needs a Mac running Worthly to pair with, or a survivor kit.
 
 ## Install
-1. **Which Mac?** Apple menu → About This Mac.
-   - "Chip: Apple M…" → **Worthly for Apple Silicon Macs.zip**
-   - "Processor: … Intel" → **Worthly for Intel Macs.zip**
-2. Download that zip from the latest [release](../../releases/latest), unzip it, and drag **Worthly** into Applications.
-3. First launch only: macOS blocks apps that aren't from the App Store. Either double-click
-   **"Open Worthly (first time).command"** from the download, or run in Terminal:
+
+Get the files from the [latest release](../../releases/latest).
+
+### Mac
+1. Check your Mac: Apple menu › About This Mac. If it says **Chip: Apple M…**, download the file ending in `-arm64.zip`. If it says **Processor: … Intel**, download the one ending in `-x86_64.zip`.
+2. Unzip it and drag **Worthly** into Applications.
+3. The first time only, macOS may say it can't check the app, or that it's damaged. That's because Worthly isn't registered with Apple yet. Double-click **Open Worthly (first time).command** from the release, or run this in Terminal:
    ```
    xattr -dr com.apple.quarantine /Applications/Worthly.app
    ```
-4. After that, Worthly updates itself — it asks before installing a newer version.
 
-Your financial data stays on your own Mac. Nothing is uploaded.
+After that, Worthly tells you when there's a new version and asks before installing it.
+
+### Windows
+Download and run the `.msi`. Windows may warn that the publisher is unknown, because the installer isn't signed with a Windows certificate yet. Choose **More info › Run anyway** if you downloaded it from this page.
+
+### Linux
+Download the `.deb` and open it, or run `sudo apt install ./Worthly-Kin-*.deb`.
+
+### Android
+Download the `.apk` and open it on the phone. Android asks you to allow installs from your browser the first time.
+
+## Try it without your own numbers
+
+Open Worthly and turn on **View › Sample Data**. You get a made-up family with three years of activity and a guided tour. Your own records stay separate.
+
+## Good to know
+
+- **Worthly is in beta.** You get every feature for 90 days while we test with a small group of families. After that you can always view and export your records.
+- Built-in statement readers cover a number of U.S. banks, card issuers and brokerages, and we're adding more. Anything else can come in as a CSV or OFX file, through the local AI, or by hand.
+- The retirement and estate pages are planning estimates, not financial, tax or legal advice.
+- Keep your recovery code and survivor kit safe. We can't open your records for you.
+
+## Feedback
+
+Ideas and bug reports are welcome under [Issues](../../issues). Please don't post statements, account numbers or pictures of your real records there.
 
 ---
-This repository hosts only the app downloads and the signed update feed. The source code is kept private.
-
-Introducing Worthly
-Your family's finances, in one private place. Built for the AI era.
-
-I'm excited to introduce Worthly, a privacy-first personal finance and family wealth management app built for Mac.
-
-The idea is simple: most families have financial information scattered across banks, brokerage accounts, retirement accounts, real estate, loans and private investments. Often, one person is responsible for keeping track of everything. I wanted to build something better.
-
-What Worthly does
-- Consolidates family assets, liabilities and net worth.
-- Reads financial statements locally using on-device AI.
-- Tracks spending, cash flow and private investment performance.
-- Analyzes investment holdings, fund overlap and fees.
-- Models retirement planning scenarios.
-- Enables encrypted, read-only financial sharing with your spouse.
-- Provides a survivor kit to help trusted family members recover financial records when needed.
-
-Privacy by design
-- No bank login credentials required.
-- No financial statement uploads.
-- On-device AI processing.
-- AES-256 encryption and automatic backups.
-- Your financial data stays under your control.
-
-What's next?
-Worthly is currently in early development and preparing for testing with a select group of families. I'll use this channel to share product updates, new features, development milestones and upcoming releases.
-
-Feedback, ideas and constructive criticism are always welcome.
-
-Worthly — Know where you stand. Keep it in the family.
+This page hosts the app downloads and signed update files. The source code is private.

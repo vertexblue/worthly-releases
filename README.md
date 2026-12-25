@@ -57,9 +57,10 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 
 ![Worthly Kin on Windows and Linux](images/kin-windows-linux.png)
 
-- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags. On Windows and Linux they can select several transactions and change them together.
-- **On an Android phone:** a read-only view to carry with you.
+- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows and Linux they can select several transactions and change them together.
+- **On an Android phone or tablet:** a read-only view to carry with you. Tablets get a wider layout, like the Mac's.
 - **Survivor kit:** three pieces, and any two of them open the records. Give them to people you trust, so your family isn't locked out if something happens to you.
+- **Time to change your mind:** if you stop sharing, everything keeps working for 30 days, and you can take it back until then.
 
 ### Collaboration: you have the last word
 When someone changes transactions on a paired computer, your Mac applies the changes and lists them in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.
@@ -83,32 +84,34 @@ When someone changes transactions on a paired computer, your Mac applies the cha
 | **Windows** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD PC |
 | **Linux** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD, installs from a `.deb` |
 | **Android** | Worthly Kin: read-only | Android 12 or later |
-| **iPhone** | In development | |
+| **iPhone and iPad** | In development | |
 
 Worthly Kin needs a Mac running Worthly to pair with, or a survivor kit.
 
 ## Install
 
-Get the files from the [latest release](../../releases/latest).
+Get the files from the [latest release](../../releases/latest). Each one says which system and processor it's for.
 
 ### Mac
-1. Check your Mac: Apple menu › About This Mac. If it says **Chip: Apple M…**, download the file ending in `-arm64.zip`. If it says **Processor: … Intel**, download the one ending in `-x86_64.zip`.
+1. Check your Mac: Apple menu › About This Mac. If it says **Chip: Apple M…**, download the **Apple silicon** file, ending in `-arm64.zip`. If it says **Processor: … Intel**, download the **Intel** file, ending in `-x86_64.zip`.
 2. Unzip it and drag **Worthly** into Applications.
 3. The first time only, macOS may say it can't check the app, or that it's damaged. That's because Worthly isn't registered with Apple yet. Double-click **Open Worthly (first time).command** from the release, or run this in Terminal:
    ```
    xattr -dr com.apple.quarantine /Applications/Worthly.app
    ```
 
-After that, Worthly tells you when there's a new version and asks before installing it.
+After that, Worthly tells you when there's a new version and asks before installing it. If macOS then asks about your Keychain, choose **Always Allow**: that's where Worthly keeps the keys to your records.
 
 ### Windows
 Download and run the `.msi`. Windows may warn that the publisher is unknown, because the installer isn't signed with a Windows certificate yet. Choose **More info › Run anyway** if you downloaded it from this page.
+
+To update, run the newer `.msi` over the version you have. Don't uninstall first, because that removes the pairing.
 
 ### Linux
 Download the `.deb` and open it, or run `sudo apt install ./Worthly-Kin-*.deb`.
 
 ### Android
-Download the `.apk` and open it on the phone. Android asks you to allow installs from your browser the first time.
+Download the `.apk` and open it on the phone or tablet. Android asks you to allow installs from your browser the first time.
 
 ## Try it without your own numbers
 
@@ -126,4 +129,4 @@ Open Worthly and turn on **View › Sample Data**. You get a made-up family with
 Ideas and bug reports are welcome under [Issues](../../issues). Please don't post statements, account numbers or pictures of your real records there.
 
 ---
-This page hosts the app downloads and signed update files. The source code is private.
+This page hosts the app downloads and signed update files. The source code is private. Open-source software used in each app is listed in the app itself.

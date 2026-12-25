@@ -100,18 +100,20 @@ Get the files from the [latest release](../../releases/latest). Each one says wh
    xattr -dr com.apple.quarantine /Applications/Worthly.app
    ```
 
-After that, Worthly tells you when there's a new version and asks before installing it. If macOS then asks about your Keychain, choose **Always Allow**: that's where Worthly keeps the keys to your records.
+After that, Worthly tells you when there's a new version and asks before installing it. To check yourself, click the arrow button beside the bell. If macOS then asks about your Keychain, choose **Always Allow**: that's where Worthly keeps the keys to your records.
 
 ### Windows
 Download and run the `.msi`. Windows may warn that the publisher is unknown, because the installer isn't signed with a Windows certificate yet. Choose **More info › Run anyway** if you downloaded it from this page.
 
-To update, run the newer `.msi` over the version you have. Don't uninstall first, because that removes the pairing.
+To update, click the arrow button at the top of the window, then **Update**. You can also run the newer `.msi` over the version you have. Don't uninstall first, because that removes the pairing.
 
 ### Linux
-Download the `.deb` and open it, or run `sudo apt install ./Worthly-Kin-*.deb`.
+Download the `.deb` and open it, or run `sudo apt install ./Worthly-Kin-*.deb`. To update, click the arrow button at the top of the window, then **Update**.
 
 ### Android
 Download the `.apk` and open it on the phone or tablet. Android asks you to allow installs from your browser the first time.
+
+You only need to download it once. After that, the main Mac puts each new version in your shared folder while Worthly is open there, and the app offers **Update**. Android may ask once more to allow installs, this time from Worthly Kin. To check yourself, use **Check for Updates** in Settings. The Android app never connects to the internet. This needs version 0.2.19 or later on the main Mac.
 
 ## Try it without your own numbers
 

@@ -48,6 +48,9 @@ Test your plan against 10,000 simulated markets. Then ask the real questions: *C
 ### Estate planning and reports
 See who owns what, a projection of estate tax, and where everything goes if either spouse dies first. Print a bank-ready personal financial statement for each person.
 
+### Business records, for firms (pilot)
+Bookkeepers, CPAs and advisors can keep each client's records apart, for a family or a business. Every client has its own encrypted records, keys and backups. A business has owners with their shares, and they can follow it on their own devices. This needs a Firm licence.
+
 ### AI that stays on your Mac
 For statements Worthly doesn't recognize, you can turn on an AI model that runs entirely on your Mac. It fills in the details beside the PDF for you to check, and nothing is saved until you approve it. It's optional and needs an Apple silicon Mac with at least 16 GB of memory.
 
@@ -59,8 +62,12 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 
 - **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows and Linux they can select several transactions and change them together.
 - **On an Android phone or tablet:** a read-only view to carry with you. Tablets get a wider layout, like the Mac's.
-- **Survivor kit:** three pieces, and any two of them open the records. Give them to people you trust, so your family isn't locked out if something happens to you.
+- **Survivor kit:** three pieces, and any two of them open the records. Each printed page says whose records it opens. Give them to people you trust, so your family isn't locked out if something happens to you.
 - **Time to change your mind:** if you stop sharing, everything keeps working for 30 days, and you can take it back until then.
+
+### Shared with Me: other people's records beside yours
+
+A business partner's books, or a parent's finances, can sit next to your own household. Pair with each owner once, then switch between them on your Mac, Windows or Linux computer, or Android device. Each has its own key, they're never added together, and viewing is free.
 
 ### Collaboration: you have the last word
 When someone changes transactions on a paired computer, your Mac applies the changes and lists them in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.

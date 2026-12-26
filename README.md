@@ -9,7 +9,7 @@ Your family's finances, in one private place, on your own Mac.</p>
 
 ![Net worth, accounts and transactions in Worthly](images/accounts.jpg)
 
-*All pictures show the made-up family that comes with the app.*
+*All names and numbers in the pictures are made up.*
 
 Most families have their finances scattered across banks, brokerages, retirement plans, real estate, loans and private deals, and one person who keeps track of it all. Worthly brings everything together without asking for a single bank password, and makes sure the rest of the family isn't left in the dark.
 

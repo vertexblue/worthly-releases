@@ -51,6 +51,10 @@ See who owns what, a projection of estate tax, and where everything goes if eith
 ### Business records, for firms (pilot)
 Bookkeepers, CPAs and advisors can keep each client's records apart, for a family or a business. Every client has its own encrypted records, keys and backups. A business has owners with their shares, and they can follow it on their own devices. This needs a Firm licence.
 
+![A firm's client list, with made-up clients](images/firm-clients.png)
+
+<p align="center"><img src="images/firm-add-client.png" width="460" alt="Adding a client as a family or a business"></p>
+
 ### AI that stays on your Mac
 For statements Worthly doesn't recognize, you can turn on an AI model that runs entirely on your Mac. It fills in the details beside the PDF for you to check, and nothing is saved until you approve it. It's optional and needs an Apple silicon Mac with at least 16 GB of memory.
 
@@ -63,11 +67,28 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 - **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows and Linux they can select several transactions and change them together.
 - **On an Android phone or tablet:** a read-only view to carry with you. Tablets get a wider layout, like the Mac's.
 - **Survivor kit:** three pieces, and any two of them open the records. Each printed page says whose records it opens. Give them to people you trust, so your family isn't locked out if something happens to you.
+- **Recovery code:** if you encrypt your backups, you print a code that opens them on another Mac. It has a number and says whose records it opens.
 - **Time to change your mind:** if you stop sharing, everything keeps working for 30 days, and you can take it back until then.
+
+<p align="center"><img src="images/recovery-code.png" width="420" alt="A printed recovery code page; the code is only an example"><br><sub>A printed recovery code. This one is only an example.</sub></p>
 
 ### Shared with Me: other people's records beside yours
 
 A business partner's books, or a parent's finances, can sit next to your own household. Pair with each owner once, then switch between them on your Mac, Windows or Linux computer, or Android device. Each has its own key, they're never added together, and viewing is free.
+
+**On a Mac**, your household comes first, with other people's records below it:
+
+![Shared with Me on a Mac](images/shared-with-me-mac.png)
+
+**On Windows and Linux**, click the name at the top left to switch:
+
+![Switching between owners in Worthly Kin on Windows and Linux](images/shared-with-me-switch.png)
+
+**To add records**, choose the owner's shared folder. They approve your device on their Mac.
+
+| Mac | Windows and Linux |
+|---|---|
+| <img src="images/shared-with-me-add.png" alt="Adding shared records on a Mac"> | <img src="images/shared-with-me-settings.png" alt="The Shared with me list in Settings on Windows and Linux"> |
 
 ### Collaboration: you have the last word
 When someone changes transactions on a paired computer, your Mac applies the changes and lists them in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.

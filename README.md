@@ -95,6 +95,22 @@ When someone changes transactions on a paired computer, your Mac applies the cha
 
 ![Reviewing changes from paired computers](images/collaboration.jpg)
 
+## Coming next: the full app on Windows
+
+*In testing. It isn't in the download yet: today's Windows version is the viewer described above.*
+
+Soon a household won't need a Mac. The next Windows version can hold the records itself: import statements, plan retirement and your estate, and share with the family.
+
+![Setting up a household on Windows](images/windows-setup.png)
+
+**Check a statement at a glance.** Balances, money in and money out, with a green tick when everything agrees.
+
+![Reviewing a statement on Windows](images/windows-review.png)
+
+**See how you did between any two dates**, against the S&P 500, Nasdaq 100, Dow or Russell 2000.
+
+![Performance on Windows](images/windows-performance.png)
+
 ## Privacy by design
 
 - No bank credentials, no account linking, and no ads.
@@ -109,7 +125,7 @@ When someone changes transactions on a paired computer, your Mac applies the cha
 | | What you get | Needs |
 |---|---|---|
 | **Mac** | The full app, or a paired copy | macOS 14 or later, Apple silicon or Intel |
-| **Windows** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD PC |
+| **Windows** (beta) | Worthly Kin: viewer, transaction edits, survivor access. [The full app is in testing](#coming-next-the-full-app-on-windows) | 64-bit Intel or AMD PC |
 | **Linux** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD, installs from a `.deb` |
 | **Android** | Worthly Kin: read-only | Android 12 or later |
 | **iPhone and iPad** | In development | |

@@ -3,7 +3,7 @@
 <h1 align="center">Worthly</h1>
 
 <p align="center"><b>Know where you stand. Keep it in the family.</b><br>
-Your family's finances, in one private place, on your own Mac.</p>
+Your family's finances, in one private place, on your own Mac or Windows PC.</p>
 
 <p align="center"><a href="../../releases/latest"><b>Download the latest release</b></a> · <a href="#install">How to install</a> · <a href="#privacy-by-design">Privacy</a></p>
 
@@ -16,14 +16,14 @@ Most families have their finances scattered across banks, brokerages, retirement
 ## Why Worthly
 
 - **No bank logins.** Drop in the statements you already get. Worthly never asks for your bank username or password.
-- **Your records stay with you.** They live on your Mac, not in our cloud. We don't have one.
+- **Your records stay with you.** They live on your computer, not in our cloud. We don't have one.
 - **The whole picture.** Checking to 401(k), the house, the car, and the private fund that only sends a PDF once a quarter.
 - **Made for two, and for the day it matters.** Share an encrypted copy with your spouse, and leave a survivor kit so your family can open the records without you.
 
 ## What it does
 
 ### Net worth and accounts
-Every account by type, owner and institution, with its history. Import PDF statements, Quicken/OFX files and CSVs. Worthly reads them on your Mac, shows what changed and asks before accepting.
+Every account by type, owner and institution, with its history. Import PDF statements, Quicken/OFX files and CSVs. Worthly reads them on your computer, shows what changed and asks before accepting.
 
 ### Cash flow and spending
 See what came in, what went out and where it went. Click a month or a category, and the totals and transactions follow. Transactions are sorted into categories automatically, and you can add your own categories, rules, tags and splits.
@@ -56,7 +56,7 @@ Bookkeepers, CPAs and advisors can keep each client's records apart, for a famil
 <p align="center"><img src="images/firm-add-client.png" width="460" alt="Adding a client as a family or a business"></p>
 
 ### AI that stays on your Mac
-For statements Worthly doesn't recognize, you can turn on an AI model that runs entirely on your Mac. It fills in the details beside the PDF for you to check, and nothing is saved until you approve it. It's optional and needs an Apple silicon Mac with at least 16 GB of memory.
+*Mac only for now.* For statements Worthly doesn't recognize, you can turn on an AI model that runs entirely on your Mac. It fills in the details beside the PDF for you to check, and nothing is saved until you approve it. It's optional and needs an Apple silicon Mac with at least 16 GB of memory.
 
 ## Share it with your family: Worthly Kin
 
@@ -64,8 +64,11 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 
 ![Worthly Kin on Windows and Linux](images/kin-windows-linux.png)
 
-- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows and Linux they can select several transactions and change them together.
-- **On an Android phone or tablet:** a read-only view to carry with you. Tablets get a wider layout, like the Mac's.
+- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows they can select several transactions and change them together.
+- **On an Android phone or tablet:** a view to carry with you. If you allow it, they can also fix a transaction there: category, description, tags or a split. Tablets get a wider layout, like the Mac's, and can change several at once.
+
+  ![A phone's transactions, editing one, and splitting one](images/phone-edit.png)
+
 - **Survivor kit:** three pieces, and any two of them open the records. Each printed page says whose records it opens. Give them to people you trust, so your family isn't locked out if something happens to you.
 - **Recovery code:** if you encrypt your backups, you print a code that opens them on another Mac. It has a number and says whose records it opens.
 - **Time to change your mind:** if you stop sharing, everything keeps working for 30 days, and you can take it back until then.
@@ -84,22 +87,20 @@ A business partner's books, or a parent's finances, can sit next to your own hou
 
 ![Switching between owners in Worthly Kin on Windows and Linux](images/shared-with-me-switch.png)
 
-**To add records**, choose the owner's shared folder. They approve your device on their Mac.
+**To add records**, choose the owner's shared folder. They approve your device on their computer.
 
 | Mac | Windows and Linux |
 |---|---|
 | <img src="images/shared-with-me-add.png" alt="Adding shared records on a Mac"> | <img src="images/shared-with-me-settings.png" alt="The Shared with me list in Settings on Windows and Linux"> |
 
 ### Collaboration: you have the last word
-When someone changes transactions on a paired computer, your Mac applies the changes and lists them in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.
+You decide for each device: no edits, ask me first, or apply right away. When someone changes transactions on a paired computer, phone or tablet, the changes are listed in Collaboration. Changes made together are grouped. Open a group to see what changed, then approve or undo the whole group or a single transaction, for up to 7 days.
 
 ![Reviewing changes from paired computers](images/collaboration.jpg)
 
-## Coming next: the full app on Windows
+## New: the full app on Windows
 
-*In testing. It isn't in the download yet: today's Windows version is the viewer described above.*
-
-Soon a household won't need a Mac. The next Windows version can hold the records itself: import statements, plan retirement and your estate, and share with the family.
+A household no longer needs a Mac. A Windows PC can hold the records itself: import statements, plan retirement and your estate, keep a business in its own file, and share with the family. It's in beta. Reading unknown statements with AI, Export to Excel and a firm's client list are on the Mac only for now.
 
 ![Setting up a household on Windows](images/windows-setup.png)
 
@@ -125,12 +126,12 @@ Soon a household won't need a Mac. The next Windows version can hold the records
 | | What you get | Needs |
 |---|---|---|
 | **Mac** | The full app, or a paired copy | macOS 14 or later, Apple silicon or Intel |
-| **Windows** (beta) | Worthly Kin: viewer, transaction edits, survivor access. [The full app is in testing](#coming-next-the-full-app-on-windows) | 64-bit Intel or AMD PC |
-| **Linux** (beta) | Worthly Kin: viewer, transaction edits, survivor access | 64-bit Intel or AMD, installs from a `.deb` |
-| **Android** | Worthly Kin: read-only | Android 12 or later |
+| **Windows** (beta) | [The full app](#new-the-full-app-on-windows), or a paired copy | 64-bit Intel or AMD PC |
+| **Linux** (beta) | A paired copy only: viewer, transaction edits, survivor access. [0.2.21](../../releases/tag/v0.2.21) is the latest package; ask under [Issues](../../issues) if you need a newer one | 64-bit Intel or AMD, installs from a `.deb` |
+| **Android** | Worthly Kin: viewer, and transaction edits if the owner allows them | Android 12 or later |
 | **iPhone and iPad** | In development | |
 
-Worthly Kin needs a Mac running Worthly to pair with, or a survivor kit.
+A paired copy needs a Mac or Windows PC running Worthly to pair with, or a survivor kit.
 
 ## Install
 
@@ -152,16 +153,18 @@ Download and run the `.msi`. Windows may warn that the publisher is unknown, bec
 To update, click the arrow button at the top of the window, then **Update**. You can also run the newer `.msi` over the version you have. Don't uninstall first, because that removes the pairing.
 
 ### Linux
-Download the `.deb` and open it, or run `sudo apt install ./Worthly-Kin-*.deb`. To update, click the arrow button at the top of the window, then **Update**.
+There's no new package in 0.2.28. Download the `.deb` from [0.2.21](../../releases/tag/v0.2.21) and open it, or run `sudo apt install ./Worthly-Kin-*.deb`. When there's a newer one, click the arrow button at the top of the window, then **Update**.
 
 ### Android
 Download the `.apk` and open it on the phone or tablet. Android asks you to allow installs from your browser the first time.
 
-You only need to download it once. After that, the main Mac puts each new version in your shared folder while Worthly is open there, and the app offers **Update**. Android may ask once more to allow installs, this time from Worthly Kin. To check yourself, use **Check for Updates** in Settings. The Android app never connects to the internet. This needs version 0.2.19 or later on the main Mac.
+You only need to download it once. After that, the main computer puts each new version in your shared folder while Worthly is open there, and the app offers **Update**. Android may ask once more to allow installs, this time from Worthly Kin. To check yourself, use **Check for Updates** in Settings. The Android app never connects to the internet. This needs version 0.2.19 or later on the main computer.
+
+**To edit transactions on a phone or tablet,** the main computer needs 0.2.28. There, open Settings › Sharing and allow edits for that device. If the phone was paired with a single file, it asks you to choose the Worthly Shared folder once.
 
 ## Try it without your own numbers
 
-Open Worthly and turn on **View › Sample Data**. You get a made-up family with three years of activity and a guided tour. Your own records stay separate.
+On a Mac, turn on **View › Sample Data**. On Windows, choose the sample on the first page or **Take the Tour** in Settings. You get a made-up family with three years of activity and a guided tour. Your own records stay separate.
 
 ## Good to know
 

@@ -25,6 +25,9 @@ Most families have their finances scattered across banks, brokerages, retirement
 ### Net worth and accounts
 Every account by type, owner and institution, with its history. Import PDF statements, Quicken/OFX files and CSVs. Worthly reads them on your computer, shows what changed and asks before accepting.
 
+### Insights
+Up to five facts from your own records at a time: spending that went up, more at one bank than is usually insured, what subscriptions add up to. Open one to see what's behind it, and ignore any you don't need. Facts only, not financial advice.
+
 ### Cash flow and spending
 See what came in, what went out and where it went. Click a month or a category, and the totals and transactions follow. Transactions are sorted into categories automatically, and you can add your own categories, rules, tags and splits.
 
@@ -49,7 +52,7 @@ Test your plan against 10,000 simulated markets. Then ask the real questions: *C
 See who owns what, a projection of estate tax, and where everything goes if either spouse dies first. Print a bank-ready personal financial statement for each person.
 
 ### Business records, for firms (pilot)
-Bookkeepers, CPAs and advisors can keep each client's records apart, for a family or a business. Every client has its own encrypted records, keys and backups. A business has owners with their shares, and they can follow it on their own devices. This needs a Firm licence.
+Bookkeepers, CPAs and advisors can keep each client's records apart, for a family or a business. Every client has its own encrypted records, keys and backups. A business has owners with their shares, and they can follow it on their own devices. This works on Mac and Windows and needs a Firm license.
 
 ![A firm's client list, with made-up clients](images/firm-clients.png)
 
@@ -64,7 +67,7 @@ Worthly Kin is the companion copy for the people you trust. You approve each dev
 
 ![Worthly Kin on Windows and Linux](images/kin-windows-linux.png)
 
-- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows they can select several transactions and change them together.
+- **On a Mac, Windows or Linux computer:** the full picture, including estate planning and statements. If you allow it, they can also change a transaction's category, description and tags, or split it. On Windows they can select several transactions and change them together. From a paired Mac or Windows PC they can also send in statements, approve them, and change rules and categories.
 - **On an Android phone or tablet:** a view to carry with you. If you allow it, they can also fix a transaction there: category, description, tags or a split. Tablets get a wider layout, like the Mac's, and can change several at once.
 
   ![A phone's transactions, editing one, and splitting one](images/phone-edit.png)
@@ -98,9 +101,9 @@ You decide for each device: no edits, ask me first, or apply right away. When so
 
 ![Reviewing changes from paired computers](images/collaboration.jpg)
 
-## New: the full app on Windows
+## The full app on Windows
 
-A household no longer needs a Mac. A Windows PC can hold the records itself: import statements, plan retirement and your estate, keep a business in its own file, and share with the family. It's in beta. Reading unknown statements with AI, Export to Excel and a firm's client list are on the Mac only for now.
+A household no longer needs a Mac. A Windows PC can hold the records itself: import statements, plan retirement and your estate, keep a business in its own file, and share with the family. It's in beta. You can also move a household there from a Mac. Reading unknown statements with AI and Export to Excel are on the Mac only.
 
 ![Setting up a household on Windows](images/windows-setup.png)
 
@@ -119,14 +122,14 @@ A household no longer needs a Mac. A Windows PC can hold the records itself: imp
 - You can encrypt your records and backups with AES-256.
 - Sharing between up-to-date devices uses post-quantum encryption (ML-KEM-1024) on top of today's standard, so a copy saved now stays protected against future computers.
 
-**When Worthly goes online:** for prices, using your own free Tiingo key (only ticker symbols are sent); for public fund and index data; for bank logos; for app updates; and, only if you ask, to download the AI model or check an address with the U.S. Census Bureau. Your balances, transactions and statements are never part of it.
+**When Worthly goes online:** for prices, using your own free Tiingo key (only ticker symbols are sent); for public fund and index data; for bank logos; for app updates, from our own site; on a Mac, to check your license; and, only if you ask, to download the AI model or check an address with the U.S. Census Bureau. Your balances, transactions and statements are never part of it.
 
 ## Platforms
 
 | | What you get | Needs |
 |---|---|---|
 | **Mac** | The full app, or a paired copy | macOS 14 or later, Apple silicon or Intel |
-| **Windows** (beta) | [The full app](#new-the-full-app-on-windows), or a paired copy | 64-bit Intel or AMD PC |
+| **Windows** (beta) | [The full app](#the-full-app-on-windows), or a paired copy | 64-bit Intel or AMD PC |
 | **Linux** (beta) | A paired copy only: viewer, transaction edits, survivor access. [0.2.21](../../releases/tag/v0.2.21) is the latest package; ask under [Issues](../../issues) if you need a newer one | 64-bit Intel or AMD, installs from a `.deb` |
 | **Android** | Worthly Kin: viewer, and transaction edits if the owner allows them | Android 12 or later |
 | **iPhone and iPad** | In development | |
@@ -153,14 +156,14 @@ Download and run the `.msi`. Windows may warn that the publisher is unknown, bec
 To update, click the arrow button at the top of the window, then **Update**. You can also run the newer `.msi` over the version you have. Don't uninstall first, because that removes the pairing.
 
 ### Linux
-There's no new package in 0.2.28. Download the `.deb` from [0.2.21](../../releases/tag/v0.2.21) and open it, or run `sudo apt install ./Worthly-Kin-*.deb`. When there's a newer one, click the arrow button at the top of the window, then **Update**.
+There's no new package in 0.2.29. Download the `.deb` from [0.2.21](../../releases/tag/v0.2.21) and open it, or run `sudo apt install ./Worthly-Kin-*.deb`. When there's a newer one, click the arrow button at the top of the window, then **Update**.
 
 ### Android
 Download the `.apk` and open it on the phone or tablet. Android asks you to allow installs from your browser the first time.
 
 You only need to download it once. After that, the main computer puts each new version in your shared folder while Worthly is open there, and the app offers **Update**. Android may ask once more to allow installs, this time from Worthly Kin. To check yourself, use **Check for Updates** in Settings. The Android app never connects to the internet. This needs version 0.2.19 or later on the main computer.
 
-**To edit transactions on a phone or tablet,** the main computer needs 0.2.28. There, open Settings › Sharing and allow edits for that device. If the phone was paired with a single file, it asks you to choose the Worthly Shared folder once.
+**To edit transactions on a phone or tablet,** the main computer needs 0.2.28 or later. There, open Settings › Sharing and allow edits for that device. If the phone was paired with a single file, it asks you to choose the Worthly Shared folder once.
 
 ## Try it without your own numbers
 
@@ -178,4 +181,4 @@ On a Mac, turn on **View › Sample Data**. On Windows, choose the sample on the
 Ideas and bug reports are welcome under [Issues](../../issues). Please don't post statements, account numbers or pictures of your real records there.
 
 ---
-This page hosts the app downloads and signed update files. The source code is private. Open-source software used in each app is listed in the app itself.
+This page hosts the app downloads and signed update files. Versions after 0.2.28 look for updates at updates.worthly.vertexblue.us. The source code is private. Open-source software used in each app is listed in the app itself.
